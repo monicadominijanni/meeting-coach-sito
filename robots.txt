@@ -1,0 +1,3 @@
+# Anteprima: il sito non va indicizzato. Cancellare questo file quando il sito sarà pubblico.
+User-agent: *
+Disallow: /
