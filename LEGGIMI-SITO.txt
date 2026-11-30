@@ -1,0 +1,47 @@
+MEETING COACH - SITO DI PRESENTAZIONE (anteprima)
+=================================================
+
+Cosa c'e' nella cartella "meeting-coach-sito" (sono i file da caricare su GitHub):
+- index.html   la pagina del sito (tutto in un file: testi, stile, animazioni)
+- favicon.svg  l'icona che compare nella scheda del browser
+- robots.txt   dice ai motori di ricerca di NON indicizzare il sito (serve solo durante l'anteprima)
+
+Questo file (LEGGIMI-SITO.txt) NON va caricato: e' solo per te.
+
+
+COME METTERLO ONLINE CON GITHUB PAGES (gratis)
+----------------------------------------------
+1. Su GitHub: pulsante verde "New" -> nome del repository: meeting-coach-sito
+   Scegli "Public" (con il piano gratuito GitHub Pages funziona solo con repository pubblici;
+   il contenuto e' comunque quello che il sito mostra a tutti) -> "Create repository".
+
+2. Nella pagina del repository clicca "uploading an existing file" (o Add file -> Upload files).
+   Trascina i TRE file dalla cartella "meeting-coach-sito" (non lo zip, i file):
+   index.html, favicon.svg, robots.txt.
+   Poi "Commit changes".
+
+3. Vai in Settings -> Pages (menu a sinistra).
+   In "Build and deployment": Source = "Deploy from a branch".
+   Branch = "main", cartella "/ (root)" -> Save.
+
+4. Aspetta 1-2 minuti e ricarica la pagina Settings -> Pages: in alto compare l'indirizzo, che sara':
+   https://monicadominijanni.github.io/meeting-coach-sito/
+   Quello e' l'indirizzo da mandare a Luigi.
+
+Per cambiare qualcosa dopo: dimmelo, ti rigenero index.html e lo sostituisci su GitHub
+(apri il file -> matita -> incolla, oppure Add file -> Upload files con lo stesso nome).
+
+
+COSA NON FA ANCORA (da sistemare prima di renderlo pubblico)
+------------------------------------------------------------
+- Il modulo "Voglio partecipare" e' dimostrativo: non invia nulla. Va collegato a un contatto
+  (un indirizzo email o un servizio per moduli). Dimmi quale scegli.
+- Il sito e' marcato "non indicizzare": quando e' pronto, si toglie la riga <meta name="robots" ...>
+  da index.html e si cancella robots.txt. Altrimenti Google non lo trova.
+- I caratteri (font) vengono caricati dai server di Google: per il lancio conviene includerli nel sito,
+  per evitare problemi di riservatezza. Lo faccio io quando sara' il momento.
+- Privacy, cookie e note legali: da definire con l'avvocato prima del lancio (il sito attuale non
+  raccoglie dati, ma quando il modulo sara' collegato servira' l'informativa).
+- Dominio: quando lo scegliamo, si collega a GitHub Pages (o a Netlify) con pochi passaggi.
+- Gli articoli e i video nella sezione Materiali portano a siti esterni: controlla i collegamenti
+  prima del lancio e che i titoli siano quelli giusti.
